@@ -3,7 +3,7 @@ BUILD_DIR := build
 APP_BUNDLE := $(BUILD_DIR)/$(APP_NAME).app
 RELEASE_BIN := .build/release/$(APP_NAME)
 
-.PHONY: build test icon app install run probe clean
+.PHONY: build test icon app install run probe dist clean
 
 build:
 	swift build -c release
@@ -35,6 +35,9 @@ run: app
 probe:
 	swift run $(APP_NAME) --probe
 
+dist:
+	bash Scripts/package_release.sh
+
 clean:
 	swift package clean
-	rm -rf "$(BUILD_DIR)"
+	rm -rf "$(BUILD_DIR)" dist
