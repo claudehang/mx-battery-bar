@@ -78,3 +78,7 @@ make probe
 ## 权限说明
 
 首次启动 `MXBatteryBar.app` 时，macOS 会弹出蓝牙权限申请，点击允许即可（也可在 **系统设置 → 隐私与安全性 → 蓝牙** 中手动勾选 `MXBatteryBar`）。无需开启输入监控或辅助功能权限。
+
+## 许可证
+
+本项目基于 [MIT License](./LICENSE) 开源。
